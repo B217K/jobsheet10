@@ -24,13 +24,9 @@ public class Bioskop07 {
         for (String[] barisPenonton : penonton){
             System.out.println("Pangjang baris: "+ barisPenonton.length);
         }
-
-        System.out.println("Penonton pada baris ke-3: ");
-       
-        for (String i : penonton[2]) {
-            System.out.println(i);
+        for (int i = 0; i < penonton.length; i++){
+            System.out.println("Penonton baris ke-"+ (i+1) +": "+ String.join(",", penonton[i]));
         }
-
         sc.close();
     }
 }
